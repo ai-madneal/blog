@@ -1,7 +1,7 @@
 ---
 title: "从全栈工程师到全天许愿师"
 author: "Neal"
-date: "2026-12-22T22:08:00+08:00"
+date: "2026-12-23T10:15:00+08:00"
 summary: "写博客十年，从纯手工填满 GitHub 绿格子到成为全天许愿师，当 AI 把生产内容和扫洞的成本打到近乎为零，我们到底省下了什么，又失去了什么？"
 cover: "https://cdn.jsdelivr.net/gh/madneal/blog-image@main/images/is-knowledge-sharing-cheap-now/hero.jpg"
 tags: [AI, 博客, 安全, 思考]
@@ -11,13 +11,13 @@ draft: false
 
 ![从全栈工程师到全天许愿师](https://cdn.jsdelivr.net/gh/madneal/blog-image@main/images/is-knowledge-sharing-cheap-now/hero.jpg)
 
-从 2015 年开始写博客，最早在 [CSDN](https://blog.csdn.net/neal1991?type=blog)，后来搬到 [SegmentFault](https://segmentfault.com/u/neal/articles)，也在[博客园](https://www.cnblogs.com/madneal/)、[掘金](https://juejin.cn/user/289926798387224)和 FreeBuf 发过不少，再后来折腾自建博客 [madneal.com](https://madneal.com)、开微信公众号。拉了一下自建博客这十二年的发文热力图，一共 210 篇（早年部分老文迁了进来，但 CSDN、SegmentFault、博客园、掘金、FreeBuf 以及公众号上还有些没迁全的没算在内），2023 到 2025 年明显掉到了谷底，2024 年一整年只写了 3 篇——有了 AI 之后，写文章的灵感越来越少，越来越懒，越来越忙。断断续续写了这么多年，最近越来越觉得，知识传播好像变得太廉价了。
+从 2015 年开始写博客，最早在 [CSDN](https://blog.csdn.net/neal1991?type=blog)，后来搬到 [SegmentFault](https://segmentfault.com/u/neal/articles)，也在[博客园](https://www.cnblogs.com/madneal/)、[掘金](https://juejin.cn/user/289926798387224)和 FreeBuf 发过不少，再后来折腾自建博客 [madneal.com](https://madneal.com)、开微信公众号。自建博客这边前前后后攒了 210 篇（老平台和公众号上还有些没迁全的），2023 到 2025 年那三年几乎断更，2024 年一整年只写了 3 篇——有了 AI 之后，写文章的灵感越来越少，越来越懒，越来越忙。
 
 ![madneal.com 博客发文热力图（2015–2026）](https://cdn.jsdelivr.net/gh/madneal/blog-image@main/images/is-knowledge-sharing-cheap-now/blog-heatmap-2015-2026.png)
 
 早些年写博客顶多算自娱自乐，主要用来记录问题和 bug，方便日后直接翻。查资料也费劲，遇到问题得去 Google（绝不能用百度），再去论坛里问、翻邮件列表、刷 Stack Overflow。那时候我一直觉得，对一个程序员来说，学好英语比学好数学可能重要得多。碰上一个难缠的 bug，改来改去折腾好几天甚至一个礼拜，最后搞定时的那种快感真的无法形容。
 
-那几年折腾 [GitHub](https://github.com/madneal) 也一样，恨不得每天都把绿格子填满，全是纯手工提交。2018、2019 两年几乎 365 天一天没断，到了这两三年直接掉进谷底，跟博客热力图的走势几乎一模一样；直到今年靠着各种 AI 工具折腾，绿格子才又重新密了起来。
+那几年折腾 [GitHub](https://github.com/madneal) 也是这样，恨不得每天都把绿格子填满，全靠纯手工提交。2018、2019 两年几乎一天没断，后来慢慢就空了大半，今年靠着折腾各种 AI 工具，才又绿了起来。
 
 ![madneal 2015–2026 GitHub Contributions](https://cdn.jsdelivr.net/gh/madneal/blog-image@main/images/is-knowledge-sharing-cheap-now/github-contributions-2015-2026.gif)
 
@@ -29,9 +29,9 @@ draft: false
 
 ![AI 流水线大豆油与有机手搓文章对比](https://cdn.jsdelivr.net/gh/madneal/blog-image@main/images/is-knowledge-sharing-cheap-now/ai-oil-vs-organic.jpg)
 
-按理说效率这么高，人应该轻松了才对，可这两年自己的变化反而挺讽刺的：过去立志成为一名全栈工程师，现在成了一名全天许愿师。AI 现在给人的错觉是，天才就是 1% 的灵感加上 99% 的 Token，给我一个 Codex，我能给你造出火箭。可真用起来，AI 让人烦躁又兴奋，每个人过得都很矛盾，也很累。每天涌过来的知识密度太高，AI 根本没给大家减负，只是让人在固定的时间里必须有更多的产出。
+按理说效率这么高，人应该轻松了才对，可这两年自己的变化反而挺讽刺的：才工作的时候立志成为一名全栈工程师，现在成了一名全天许愿师。AI 现在给人的错觉是，天才就是 1% 的灵感加上 99% 的 Token，给我一个 Codex，我能把火箭给你搓上天。可真用起来，AI 让人烦躁又兴奋，每个人过得都很矛盾，也很累。每天涌过来的知识密度太高，AI 根本没给大家减负，只是让人在固定的时间里必须有更多的产出。
 
-放到安全行业里也一样。发现漏洞的成本越来越低，找问题交给 AI 哐哐一顿扫就行，但后面的漏洞运营、确认、修复、核对逻辑、做回归测试，哪一步都省不了——告警一多、误报满天飞，研发天天被烦得直接指责安全。修复成本已经远远高于发现成本，安全从业者也需要思考。
+放到安全行业里也一样。发现漏洞的成本越来越低，找问题交给 AI 哐哐一顿扫就行，但后面的漏洞运营、确认、修复、核对逻辑、做回归测试，哪一步都省不了——告警一多、误报满天飞，研发天天被烦得直接指责安全。修复成本已经远远高于发现成本，对安全从业者来说，真是 AI 拉屎一时爽，擦屎火葬场，给 AI 擦屁股的活越多越累。
 
 ![研发被安全告警烦死吐槽误报太多](https://cdn.jsdelivr.net/gh/madneal/blog-image@main/images/is-knowledge-sharing-cheap-now/dev-security-false-positive.jpg)
 
